@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="ui-monospace,Menlo,Consolas,monospace">
+<style>
+.bg{fill:#0b1324}.box{fill:#111c33;stroke:#2c4a7a;stroke-width:1.5}.hl{fill:#132a4a;stroke:#4f9cff;stroke-width:1.8}
+.t{fill:#e6edf7;font-size:15px;font-weight:700}.s{fill:#8aa4c8;font-size:12px}.h{fill:#4f9cff;font-size:12px;letter-spacing:2px}
+.a{stroke:#4f9cff;stroke-width:1.6;fill:none;marker-end:url(#m)}
+.flow{stroke:#7cc4ff;stroke-width:2;fill:none;stroke-dasharray:6 10;animation:d 1.6s linear infinite}
+@keyframes d{to{stroke-dashoffset:-32}}
+</style>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4f9cff"/></marker></defs>
+<rect class="bg" width="900" height="430" rx="18"/>
+<text class="h" x="30" y="40">GUARDSUITE XDR · ARCHITECTURE</text>
+<rect class="box" x="30" y="70" width="170" height="120" rx="10"/><text class="t" x="48" y="100">Host agent</text><text class="s" x="48" y="124">files · logs · processes</text><text class="s" x="48" y="144">connections + DNS</text><text class="s" x="48" y="164">one per host</text>
+<rect class="box" x="30" y="220" width="170" height="120" rx="10"/><text class="t" x="48" y="250">Network sensors</text><text class="s" x="48" y="274">flows and DNS</text><text class="s" x="48" y="294">telemetry</text>
+<rect class="box" x="250" y="60" width="190" height="66" rx="10"/><text class="t" x="268" y="88">ScanGuard</text><text class="s" x="268" y="110">port scans</text>
+<rect class="box" x="250" y="140" width="190" height="66" rx="10"/><text class="t" x="268" y="168">BotGuard</text><text class="s" x="268" y="190">botnet C2 beacons</text>
+<rect class="box" x="250" y="220" width="190" height="66" rx="10"/><text class="t" x="268" y="248">DNSGuard</text><text class="s" x="268" y="270">DNS exfiltration</text>
+<rect class="box" x="250" y="300" width="190" height="66" rx="10"/><text class="t" x="268" y="328">Host detection</text><text class="s" x="268" y="350">YARA · Sigma · integrity</text>
+<rect class="hl" x="490" y="120" width="170" height="80" rx="10"/><text class="t" x="508" y="152">Correlator</text><text class="s" x="508" y="176">multi-stage chains</text>
+<rect class="hl" x="490" y="230" width="170" height="80" rx="10"/><text class="t" x="508" y="262">Verifier</text><text class="s" x="508" y="286">offline local SLM</text>
+<rect class="box" x="710" y="70" width="160" height="100" rx="10"/><text class="t" x="728" y="100">SOC console</text><text class="s" x="728" y="124">live map · ATT&amp;CK</text><text class="s" x="728" y="144">AR / EN · reports</text>
+<rect class="box" x="710" y="190" width="160" height="80" rx="10"/><text class="t" x="728" y="220">Response</text><text class="s" x="728" y="244">graduated policy</text>
+<rect class="box" x="710" y="290" width="160" height="80" rx="10"/><text class="t" x="728" y="320">SIEM export</text><text class="s" x="728" y="344">OpenSearch</text>
+<path class="a" d="M200 130H230V93H250"/><path class="a" d="M200 130H230V333H250"/>
+<path class="a" d="M200 280H230V173H250"/><path class="a" d="M230 253H250"/>
+<path class="flow" d="M440 93H470V160H490M440 173H490M440 253H470V170M440 333H470V180"/>
+<path class="a" d="M575 200V230"/>
+<path class="a" d="M660 270H685V120H710"/><path class="a" d="M685 230H710"/><path class="a" d="M685 270V330H710"/>
+<text class="s" x="30" y="400">Detection core in Go with a Python reference · alerts in SQLite · exported as JSONL</text>
+</svg>

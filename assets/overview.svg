@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="240" viewBox="0 0 440 240" role="img" aria-label="GuardSuite XDR: Network + host defense: ScanGuard, BotGuard and DNSGuard, a correlator for multi-stage attacks, and an offline SLM verifier.">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14123a"/><stop offset="1" stop-color="#1d1440"/></linearGradient>
+<linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#8f86ff"/><stop offset="1" stop-color="#ff4d7e"/></linearGradient></defs>
+<style>.t{font-family:-apple-system,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.fl{animation:fl 3.6s ease-in-out infinite}@keyframes fl{0%,100%{opacity:.55}30%{opacity:1}}
+.dot{animation:pu 1.8s ease-in-out infinite}@keyframes pu{50%{opacity:.3}}</style>
+<rect x="1" y="1" width="438" height="238" rx="18" fill="url(#g)" stroke="url(#b)" stroke-opacity=".55"/>
+<text x="28" y="42" class="m" font-size="11" fill="#9c98c4" letter-spacing="1.5">XDR PLATFORM</text>
+<rect x="277" y="26" width="135" height="24" rx="12" fill="#2fd39a" fill-opacity=".16"/>
+<circle class="dot" cx="289" cy="38" r="3.5" fill="#2fd39a"/>
+<text x="297" y="42" class="t" font-size="12" font-weight="600" fill="#2fd39a">Working platform</text>
+<text x="28" y="96" class="t" font-size="26" font-weight="800" fill="#ffffff">GuardSuite XDR</text>
+<text x="28" y="122" class="t" font-size="14" fill="#b9b5dc">Network + host defense: ScanGuard, BotGuard and</text><text x="28" y="143" class="t" font-size="14" fill="#b9b5dc">DNSGuard, a correlator for multi-stage attacks, and</text><text x="28" y="164" class="t" font-size="14" fill="#b9b5dc">an offline SLM verifier.</text>
+<g class="fl" style="animation-delay:0.0s"><rect x="28" y="190" width="62" height="22" rx="6" fill="#221e4f" stroke="#3a3478"/><text x="36" y="205" class="m" font-size="11" fill="#e6e3ff">sensors</text></g><text x="95.19999999999999" y="205" class="m" font-size="11" fill="#ff4d7e">›</text><g class="fl" style="animation-delay:0.45s"><rect x="106.19999999999999" y="190" width="56" height="22" rx="6" fill="#221e4f" stroke="#3a3478"/><text x="114.19999999999999" y="205" class="m" font-size="11" fill="#e6e3ff">detect</text></g><text x="166.79999999999998" y="205" class="m" font-size="11" fill="#ff4d7e">›</text><g class="fl" style="animation-delay:0.9s"><rect x="177.79999999999998" y="190" width="75" height="22" rx="6" fill="#221e4f" stroke="#3a3478"/><text x="185.79999999999998" y="205" class="m" font-size="11" fill="#e6e3ff">correlate</text></g><text x="258.2" y="205" class="m" font-size="11" fill="#ff4d7e">›</text><g class="fl" style="animation-delay:1.35s"><rect x="269.2" y="190" width="56" height="22" rx="6" fill="#221e4f" stroke="#3a3478"/><text x="277.2" y="205" class="m" font-size="11" fill="#e6e3ff">verify</text></g><text x="329.79999999999995" y="205" class="m" font-size="11" fill="#ff4d7e">›</text><g class="fl" style="animation-delay:1.8s"><rect x="340.79999999999995" y="190" width="62" height="22" rx="6" fill="#221e4f" stroke="#3a3478"/><text x="348.79999999999995" y="205" class="m" font-size="11" fill="#e6e3ff">respond</text></g>
+<text x="28" y="228" class="m" font-size="10.5" fill="#8f86ff">Python · Go core · OpenSearch · Ollama</text>
+</svg>

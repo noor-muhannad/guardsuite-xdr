@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Animated simulation: a multi-stage attack is detected, correlated, verified and blocked">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0b24"/><stop offset="1" stop-color="#1a1238"/></linearGradient>
+<marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3a3478"/></marker></defs>
+<style>.t{font-family:-apple-system,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.e{stroke:#3a3478;stroke-width:1.6;fill:none}
+.n{fill:#1d1a45;stroke:#8f86ff;stroke-width:1.6}
+.bad{fill:#3a1430;stroke:#ff4d7e}
+.det rect{fill:#17143a;stroke:#2e2a62}
+.d1 rect{animation:h1 12s infinite}.d2 rect{animation:h2 12s infinite}.d3 rect{animation:h3 12s infinite}.d4 rect{animation:h4 12s infinite}.d5 rect{animation:h5 12s infinite}.d6 rect{animation:h6 12s infinite}
+@keyframes h1{0%,8%{stroke:#2e2a62;fill:#17143a}12%,92%{stroke:#ff4d7e;fill:#3a1430}100%{stroke:#2e2a62}}
+@keyframes h2{0%,28%{stroke:#2e2a62;fill:#17143a}32%,92%{stroke:#ff4d7e;fill:#3a1430}100%{stroke:#2e2a62}}
+@keyframes h3{0%,48%{stroke:#2e2a62;fill:#17143a}52%,92%{stroke:#ff4d7e;fill:#3a1430}100%{stroke:#2e2a62}}
+@keyframes h4{0%,62%{stroke:#2e2a62;fill:#17143a}66%,92%{stroke:#ffc04d;fill:#3a2e14}100%{stroke:#2e2a62}}
+@keyframes h5{0%,72%{stroke:#2e2a62;fill:#17143a}76%,92%{stroke:#2fd39a;fill:#123528}100%{stroke:#2e2a62}}
+@keyframes h6{0%,80%{stroke:#2e2a62;fill:#17143a}84%,92%{stroke:#2fd39a;fill:#123528}100%{stroke:#2e2a62}}
+.blk{opacity:0;animation:bk 12s infinite}@keyframes bk{0%,82%{opacity:0}86%,92%{opacity:1}100%{opacity:0}}
+.lg{font-size:12px}
+</style>
+<rect width="900" height="300" rx="20" fill="url(#bg)"/>
+<text x="26" y="34" class="m" font-size="12" fill="#ff8fab" letter-spacing="1.5">SIMULATED · KILL-CHAIN DETECTION</text>
+<path id="p1" class="e" d="M80 150 L210 150"/><path id="p2" class="e" d="M230 150 L350 90"/><path id="p3" class="e" d="M230 150 L350 210"/><path id="p4" class="e" d="M230 150 L350 150"/>
+<path id="p5" class="e" d="M370 210 L470 210"/><path id="p6" class="e" d="M370 90 L470 90"/>
+<circle class="n bad" cx="70" cy="150" r="18"/><text x="70" y="186" class="m" font-size="10" fill="#9c98c4" text-anchor="middle">attacker</text>
+<circle class="n" cx="220" cy="150" r="16"/><text x="220" y="184" class="m" font-size="10" fill="#9c98c4" text-anchor="middle">gateway</text>
+<circle class="n" cx="360" cy="90" r="15"/><text x="360" y="68" class="m" font-size="10" fill="#9c98c4" text-anchor="middle">dns</text>
+<circle class="n" cx="360" cy="150" r="20"/><text x="360" y="154" class="m" font-size="9" fill="#e6e3ff" text-anchor="middle">XDR</text>
+<circle class="n" cx="360" cy="210" r="15"/><text x="360" y="244" class="m" font-size="10" fill="#9c98c4" text-anchor="middle">ws-03</text>
+<circle class="n" cx="480" cy="90" r="13"/><text x="480" y="68" class="m" font-size="10" fill="#9c98c4" text-anchor="middle">ws-01</text>
+<circle class="n" cx="480" cy="210" r="13"/><text x="480" y="244" class="m" font-size="10" fill="#9c98c4" text-anchor="middle">c2</text>
+<g fill="#ff4d7e">
+ <circle r="4"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.02;.1;1" calcMode="linear"><mpath href="#p1"/></animateMotion></circle>
+ <circle r="4"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.05;.13;1" calcMode="linear"><mpath href="#p1"/></animateMotion></circle>
+ <circle r="4"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.2;.3;1" calcMode="linear"><mpath href="#p5"/></animateMotion></circle>
+ <circle r="4"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.24;.32;1" calcMode="linear"><mpath href="#p5"/></animateMotion></circle>
+ <circle r="4"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="1;1;0;0" keyTimes="0;.38;.5;1" calcMode="linear"><mpath href="#p6"/></animateMotion></circle>
+ <circle r="4"><animateMotion dur="12s" repeatCount="indefinite" keyPoints="1;1;0;0" keyTimes="0;.42;.52;1" calcMode="linear"><mpath href="#p6"/></animateMotion></circle>
+</g>
+<g class="blk"><circle cx="70" cy="150" r="26" fill="none" stroke="#2fd39a" stroke-width="2" stroke-dasharray="5 4"/><circle cx="480" cy="210" r="21" fill="none" stroke="#2fd39a" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="70" y="118" class="m" font-size="11" fill="#2fd39a" text-anchor="middle">blocked 1h</text></g>
+<g transform="translate(560,52)">
+ <g class="det d1"><rect width="310" height="30" rx="8"/><text x="12" y="20" class="m lg" fill="#e6e3ff">ScanGuard · T1046 port sweep</text></g>
+ <g class="det d2" transform="translate(0,36)"><rect width="310" height="30" rx="8"/><text x="12" y="20" class="m lg" fill="#e6e3ff">BotGuard · T1071 C2 beacon 60s</text></g>
+ <g class="det d3" transform="translate(0,72)"><rect width="310" height="30" rx="8"/><text x="12" y="20" class="m lg" fill="#e6e3ff">DNSGuard · T1048 DNS exfiltration</text></g>
+ <g class="det d4" transform="translate(0,108)"><rect width="310" height="30" rx="8"/><text x="12" y="20" class="m lg" fill="#e6e3ff">Correlator · 3 alerts → 1 campaign</text></g>
+ <g class="det d5" transform="translate(0,144)"><rect width="310" height="30" rx="8"/><text x="12" y="20" class="m lg" fill="#e6e3ff">Verifier (local SLM) · confirmed</text></g>
+ <g class="det d6" transform="translate(0,180)"><rect width="310" height="30" rx="8"/><text x="12" y="20" class="m lg" fill="#e6e3ff">Response · auto-block, isolate on approval</text></g>
+</g>
+</svg>
