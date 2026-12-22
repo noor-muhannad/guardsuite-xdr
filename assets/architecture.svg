@@ -9,7 +9,7 @@
 <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4f9cff"/></marker></defs>
 <rect class="bg" width="900" height="430" rx="18"/>
 <text class="h" x="30" y="40">GUARDSUITE XDR · ARCHITECTURE</text>
-<rect class="box" x="30" y="70" width="170" height="120" rx="10"/><text class="t" x="48" y="100">Host agent</text><text class="s" x="48" y="124">files · logs · processes</text><text class="s" x="48" y="144">connections + DNS</text><text class="s" x="48" y="164">one per host</text>
+<rect class="box" x="30" y="70" width="170" height="120" rx="10"/><text class="t" x="48" y="100">Host agent</text><text class="s" x="48" y="124">files · logs</text><text class="s" x="48" y="142">processes</text><text class="s" x="48" y="160">connections + DNS</text><text class="s" x="48" y="178">one per host</text>
 <rect class="box" x="30" y="220" width="170" height="120" rx="10"/><text class="t" x="48" y="250">Network sensors</text><text class="s" x="48" y="274">flows and DNS</text><text class="s" x="48" y="294">telemetry</text>
 <rect class="box" x="250" y="60" width="190" height="66" rx="10"/><text class="t" x="268" y="88">ScanGuard</text><text class="s" x="268" y="110">port scans</text>
 <rect class="box" x="250" y="140" width="190" height="66" rx="10"/><text class="t" x="268" y="168">BotGuard</text><text class="s" x="268" y="190">botnet C2 beacons</text>
